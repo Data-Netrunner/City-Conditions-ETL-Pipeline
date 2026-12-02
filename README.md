@@ -17,22 +17,22 @@ All data is pulled from **[Open-Meteo](https://open-meteo.com/)** — a free, op
 
 ## Latest KPI Snapshot
 
-- Date: **2026-11-29**
-- Avg Temp (C): **6.91**
-- Max Temp (C): **8.6**
-- Total Precip (mm): **4.7**
-- Avg Wind (km/h): **8.57**
-- Max Wind (km/h): **12.4**
-- PM2.5 Avg (ug/m3): **7.02**
-- PM2.5 Peak (ug/m3): **10.2**
+- Date: **2026-12-01**
+- Avg Temp (C): **3.19**
+- Max Temp (C): **5.4**
+- Total Precip (mm): **0.0**
+- Avg Wind (km/h): **6.99**
+- Max Wind (km/h): **9.2**
+- PM2.5 Avg (ug/m3): **3.6**
+- PM2.5 Peak (ug/m3): **5.6**
 
 ---
 
 ## Next-Day Forecast (model output)
 
-- Forecast for **2026-11-30**: **7.38 °C** average temperature
-- Persistence baseline ("same as today"): 6.91 °C
-- Model: RidgeCV on 8 engineered features, trained on 119 observed days
+- Forecast for **2026-12-02**: **5.78 °C** average temperature
+- Persistence baseline ("same as today"): 3.19 °C
+- Model: RidgeCV on 8 engineered features, trained on 121 observed days
 - Seasonal (day-of-year) features are **disabled** until the history covers most of a year — with partial coverage they extrapolate badly
 
 ### Accuracy (walk-forward backtest)
@@ -41,11 +41,11 @@ Every forecast below was made using only data available *before* the day it pred
 
 | Metric | Model | Persistence baseline |
 |---|---|---|
-| MAE (°C) | **1.86** | 1.982 |
-| RMSE (°C) | **2.355** | 2.511 |
-| Days scored | 104 | 104 |
+| MAE (°C) | **1.856** | 1.98 |
+| RMSE (°C) | **2.346** | 2.5 |
+| Days scored | 106 | 106 |
 
-**Skill score vs persistence: +6.1%** — currently beating the baseline. Skill is the share of the baseline's error the model removes; it is published whether it is positive or negative.
+**Skill score vs persistence: +6.3%** — currently beating the baseline. Skill is the share of the baseline's error the model removes; it is published whether it is positive or negative.
 
 ![Forecast vs Actual](reports/charts/forecast_vs_actual_30d.png)
 
