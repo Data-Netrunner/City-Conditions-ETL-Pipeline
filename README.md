@@ -21,16 +21,16 @@ All data is pulled from **[Open-Meteo](https://open-meteo.com/)** — a free, op
 - Avg Temp (C): **1.92**
 - Max Temp (C): **2.9**
 - Total Precip (mm): **0.7**
-- Avg Wind (km/h): **11.17**
+- Avg Wind (km/h): **11.3**
 - Max Wind (km/h): **20.0**
-- PM2.5 Avg (ug/m3): **2.38**
+- PM2.5 Avg (ug/m3): **2.47**
 - PM2.5 Peak (ug/m3): **3.9**
 
 ---
 
 ## Next-Day Forecast (model output)
 
-- Forecast for **2026-12-16**: **2.63 °C** average temperature
+- Forecast for **2026-12-16**: **2.59 °C** average temperature
 - Persistence baseline ("same as today"): 1.92 °C
 - Model: RidgeCV on 10 engineered features, trained on 135 observed days
 
