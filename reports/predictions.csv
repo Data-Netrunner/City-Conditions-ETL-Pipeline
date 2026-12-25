@@ -115,3 +115,4 @@ predicted_on,target_day,predicted_temp_c,baseline_temp_c,trained_rows,model,raw_
 2026-12-22,2026-12-22,0.47,2.05,141,RidgeCV(standardised),0.47,False,10.0,True
 2026-12-23,2026-12-23,2.52,3.01,142,RidgeCV(standardised),2.52,False,10.0,True
 2026-12-24,2026-12-24,5.18,7.41,143,RidgeCV(standardised),5.18,False,10.0,True
+2026-12-25,2026-12-25,0.87,5.92,144,RidgeCV(standardised),0.87,False,10.0,True
